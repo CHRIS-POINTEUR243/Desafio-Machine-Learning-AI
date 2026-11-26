@@ -8,15 +8,11 @@ O usuário pode fazer perguntas como “Quais GPUs temos?”, “Existem duas A1
 
 ## Demonstração
 
-**[Abrir o assistente no Streamlit](https://SEU-APP.streamlit.app/)**
+**[Abrir o assistente no Streamlit](https://desafio-machine-learning-ai-nsawjukqtuw5z9dorgpa8w.streamlit.app/)**
 
 ### Tela inicial
 
-![Tela inicial do Assistente de IA para Inventário de GPUs](docs/images/tela-inicial.png)
-
-### Exemplo de consulta
-
-![Chat mostrando a NVIDIA RTX 4090 como o modelo com menos memória, com 24 GB por GPU](docs/images/consulta-memoria.png)
+![Tela inicial do Assistente de IA para Inventário de GPUs](imagem_conversa.png)
 
 ## O que o sistema consulta
 
